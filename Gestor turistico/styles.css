@@ -1,0 +1,231 @@
+body {
+margin: 0;
+font-family: 'Poppins', sans-serif; 
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: transparent;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 1rem 2rem;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.navbar.scrolled {
+    background-color: rgba(218, 18, 26, 0.9);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    text-align: left;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    position: absolute;
+    display: none;
+    top: 100%;
+    left: 0;
+    background: white;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.1);
+    min-width: 160px;
+    text-align: left;
+    list-style: none;
+}
+
+.dropdown-content a {
+    display: block;
+    padding-left: 0.5rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    color: #333;
+    text-decoration: none;
+}
+
+.dropdown-content a:hover {
+    background: #f0f0f0;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.carrusel {
+    width: 100vw;
+    max-width: 100%;
+    height: 480px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+    position: relative;
+}
+
+.imagenes {
+    display: flex;
+    width: 500%;
+    height: 100%;
+    animation: mover 15s steps(5) infinite;
+}
+
+@keyframes mover {
+    0% { transform: translateX(0); }
+    20% { transform: translateX(0); }
+    25% { transform: translateX(-100vw); }
+    40% { transform: translateX(-100vw); }
+    45% { transform: translateX(-200vw); }
+    60% { transform: translateX(-200vw); }
+    65% { transform: translateX(-300vw); }
+    80% { transform: translateX(-300vw); }
+    85% { transform: translateX(-400vw); }
+    100% { transform: translateX(-400vw); }
+}
+
+.imagenes {
+display: flex;
+width: 500%;
+animation: mover 15s infinite;
+}
+
+.imagenes img {
+width: 100%;
+}
+
+.figures {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.figure {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.figure:hover {
+    transform: scale(1.05);
+}
+
+.figure img {
+    width: 400px;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+}
+
+.figure p {
+    margin: 0.5rem 0;
+}
+
+.figure button {
+    padding: 0.5rem 1rem;
+    background-color: #add8e6;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.figure button:hover {
+    background-color: #87cefa;
+}
+
+footer {
+background-color: #DA121A;
+text-align: center;
+padding: 1rem;
+font-size: 0.9rem;
+}
+
+footer a {
+color: #add8e6;
+margin: 0 10px;
+text-decoration: none;
+}
+
+/*estilos cultu_historia*/
+
+.seccion_rutas {
+display: flex;
+max-width: 1000px;
+margin: 50px auto;
+background-color: #fff;
+border-radius: 10px;
+overflow: hidden;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.img_seccion_rutas {
+flex: 1;
+max-height: 100%;
+aspect-ratio: 1/1;
+}
+
+.img_seccion_rutas img{
+width: 100%;
+height: 100%;
+object-fit: cover;
+display: block;
+}
+
+.cont_seccion_rutas {
+flex: 1;
+padding: 40px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+}
+
+.cont_seccion_rutaas h2 {
+font-size: 32px;
+margin-bottom: 20px;
+}
+
+.cont_seccion_rutas p {
+font-size: 18px;
+margin-bottom: 30px;
+color: #444;
+}
+
+.cont_seccion_rutas button {
+padding: 12px 25px;
+background-color: #007BFF;
+color: white;
+border: none;
+border-radius: 8px;
+font-size: 16px;
+cursor: pointer;
+transition: background-color 0.3s ease;
+}
+
+.cont_seccion_rutas button:hover {
+background-color: #0056b3;
+}

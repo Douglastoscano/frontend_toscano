@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gestor turistico interactivo</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<nav class="navbar">
+    <div class="logo">LOGO</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li class="dropdown">
+            <a href="#">rutas turisticas</a>
+        <ul class="dropdown-content">
+            <li><a href="cultu_historia.html">Cultura e historia</a></li>
+            <li><a href="gastro_comercio.html">Gastronomia y comercio</a></li>
+            <li><a href="verde_aventura.html">rutas verdes y aventura</a></li>
+            <li><a href="#">turismo religiso</a></li>
+        </ul>
+        </li>
+        <li class="dropdown">
+            <a href="#">mas servicios</a>
+        <ul class="dropdown-content">
+            <li><a href="#">hoteles</a></li>
+            <li><a href="#">agencias afiliadas</a></li>
+        </ul>
+        </li>
+        <li><a href="#">eventos</a></li>
+        <li><a href="#">Contacto</a></li>
+    </ul>
+</nav>
+<div class="carrusel">
+    <div class="imagenes">
+        <img src="/img/nortecucta.jpg" alt="Imagen 1">
+        <img src="/img/nortecucuta2.jpeg" alt="Imagen 2">
+        <img src="/img/nortecucuta3.png" alt="Imagen 3">
+        <img src="/img/nortecucuta4.png" alt="Imagen 4">
+        <img src="/img/nortecucuta5.png" alt="Imagen 5">
+    </div>
+</div>
+
+<h2 class="subtitle">Lugares destacados de Cúcuta y Villa del Rosario</h2>
+<section class="figures">
+    <div class="figure">
+        <img src="./img/imgcentrocucuta.jpg" alt="Figura 1" />
+        <h3>PARQUE SANTANDERS</h3>
+        <p>centro de cucuta en el cual se encuentra distintas ubicaciones importantes de la ciudad</p>
+        <button onclick="location.href='pagina1.html'">Ver más</button>
+    </div>
+    <div class="figure">
+        <img src="./img/caobos.img" alt="Figura 2" />
+        <h3>LOS CAOBOS</h3>
+        <p>barrio residencial, comercial e institucional de Cúcuta</p>
+        <button onclick="location.href='pagina2.html'">Ver más</button>
+    </div>
+    <div class="figure">
+        <img src="./img/maleconCucuta.jpg" alt="Figura 3" />
+        <h3>MALECÓN DE CÚCUTA</h3>
+        <p> zona verde ubicada en la Avenida Los Libertadoresa orillas del Río Pamplonita</p>
+        <button onclick="location.href='pagina3.html'">Ver más</button>
+    </div>
+    <div class="figure">
+        <img src="./img/Templo_Historico.jpg" alt="Figura 4" />
+        <h3>TEMPLO HISTORICO</h3>
+        <p>iglesia ubicada en Villa del Rosario, en 1821 sesionó el Congreso que redactó y promulgó la Constitución de 1821, mediante la cual fue creada la República de Colombia</p>
+        <button onclick="location.href='pagina4.html'">Ver más</button>
+    </div>
+    <div class="figure">
+        <img src="./img/Biblioteca-Pública.jpg" alt="Figura 5" />
+        <h3>BIBLIOTECA PÚBLICA</h3>
+        <p>La Biblioteca Pública Julio Pérez Ferrero es un biblioteca pública ubicada en la ciudad de Cúcuta, Colombia. Es el centro de consulta más grande e importante de Cúcuta y Norte de Santander</p>
+        <button onclick="location.href='pagina5.html'">Ver más</button>
+    </div>
+    <div class="figure">
+        <img src="/img/casa_general_santander.jpg" alt="Figura 6" />
+        <h3>CASA GENERAL SANTANDER</h3>
+        <p> lugar donde nació Francisco José de Paula Santander, museo que conserva algunas objetos y vestimentas pertenecientes a Santander</p>
+        <button onclick="location.href='pagina6.html'">Ver más</button>
+    </div>
+</section>
+
+<footer>
+    <p>CONTACTANOS</p>
+    <p>
+    <a href="#">Facebook</a>
+    <a href="#">Instagram</a>
+    <a href="#">X</a>
+    </p>
+</footer>
+
+<script>
+window.addEventListener('scroll', function () {
+    const navbar = document.querySelector('.navbar');
+    const carrusel = document.querySelector('.carrusel');
+    const limite = carrusel.offsetHeight;
+
+if (window.scrollY > limite) {
+    navbar.classList.add('scrolled');
+    } else {
+    navbar.classList.remove('scrolled');
+    }
+});
+</script>
+</body>
+</html>
